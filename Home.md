@@ -1,1 +1,1 @@
-Welcome to the llolil wiki!
+<a itemtype="url" href="http://lluolil.com/">  爱萝莉最新地址 </a>
